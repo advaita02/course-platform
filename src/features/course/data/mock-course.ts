@@ -1,0 +1,43 @@
+import { Course } from "@/types/course";
+
+export const mockCourses: Course[] = [
+    {
+        id: 1,
+        teacher_id: 3,
+        title: "React Fundamentals",
+        description: "Learn core React concepts from scratch.",
+        verified: true,
+        price: 49,
+        is_free: false,
+        cover_image_url: "https://picsum.photos/seed/react/600/400",
+        status: "published",
+        total_lessons: 24,
+        created_at: "2025-01-10T08:00:00Z",
+    },
+    {
+        id: 2,
+        teacher_id: 3,
+        title: "Advanced TypeScript",
+        description: "Deep dive into TypeScript for large-scale apps.",
+        verified: false,
+        price: 0,
+        is_free: true,
+        cover_image_url: "https://picsum.photos/seed/ts/600/400",
+        status: "pending",
+        total_lessons: 18,
+        created_at: "2025-01-12T08:00:00Z",
+    },
+    {
+        id: 3,
+        teacher_id: 3,
+        title: "Backend Architecture Basics",
+        description: "Understand layered architecture and clean code.",
+        verified: false,
+        price: 79,
+        is_free: false,
+        cover_image_url: "https://picsum.photos/seed/backend/600/400",
+        status: "draft",
+        total_lessons: 30,
+        created_at: "2025-01-15T08:00:00Z",
+    },
+];
